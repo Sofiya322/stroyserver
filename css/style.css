@@ -1,0 +1,176 @@
+.container {
+    background-color: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 100%;
+    height: auto !important;
+    width: 1200px;
+    margin-bottom: 0;
+    margin-top: 0;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header, footer {
+    background-color: #4e6996;
+    color: #ffffff;
+}
+
+main {
+    background-color: #f1f5f9;
+    flex: 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+aside {
+    width: 200px;
+    background-color: #cbd5e1;
+    padding: 20px;
+}
+
+img {
+    width: 40px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0;
+}
+
+.menu div {
+    background-color: #334155;
+    padding: 16px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+    color: #fb923c;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.address, .email, .tel {
+    text-align: center;
+    align-items: center;
+    padding-top: 20px;
+} 
+
+.flex-container {
+    display: flex;
+    flex: 1;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    min-height: 450px;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 280px;
+}
+
+.card > img {
+    width: 150px;
+}
+
+.card p {
+    text-align: left;
+    width: 100%;
+}
+
+footer img {
+    width: 55px;
+    height: 55px;
+}
+
+.content {
+    flex: 1;
+    background-color: #f8fafc;
+    padding: 25px;
+}
+
+.cards {
+    background-color: #f1f5f9;
+    justify-content: space-between;
+    padding: 30px 20px;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 140px;
+    padding: 8px 12px;
+    background-color: #ea580c;
+    border: 1px solid #c2410c;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.button img {
+    width: 20px;
+}
+
+.button:hover {
+    background-color: #c2410c;
+}
+
+.aaa {
+    text-decoration: none;
+    color: white;
+}
+
+.aaa:hover {
+    color: #ea580c;
+}
+
+.scard {
+    width: 250px;
+}
+
+
+
+
+
+
+
+
+
